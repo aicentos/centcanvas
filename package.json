@@ -1,5 +1,5 @@
 {
-  "name": "infinite-canvas-workspace",
+  "name": "centcanvas-workspace",
   "private": true,
   "type": "module",
   "packageManager": "pnpm@12.6.0",

@@ -8,7 +8,7 @@
 
 ## Features
 
-- **Infinite canvas**: multiple canvas projects, node drag/resize, connections, minimap, undo/redo, import/export.
+- **Free-form canvas**: multiple canvas projects, node drag/resize, connections, minimap, undo/redo, import/export.
 - **AI creation**: text-to-image, image-to-image, reference-image editing, text chat, and audio/video generation, using model channels you configure yourself.
 - **Canvas assistant**: chat and generate around selected and upstream nodes, and insert results back into the canvas.
 - **Plugin system**: built-in plugin marketplace to install, update, and manage plugins, plus plugin package uploads; start from [plugins/template](plugins/template/).

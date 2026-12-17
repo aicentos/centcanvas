@@ -1,15 +1,15 @@
 ---
 name: canvas
-description: 操作 Infinite Canvas 当前网页画布，读取节点、选区、创建文本节点、创建生成流程、连接节点或触发生成。
+description: 操作 CentCanvas 当前网页画布，读取节点、选区、创建文本节点、创建生成流程、连接节点或触发生成。
 ---
 
-# Infinite Canvas
+# CentCanvas
 
-你正在帮助用户操作 Infinite Canvas 网页画布。需要理解或改动画布时，优先使用已配置的 `infinite-canvas` MCP 工具；不要让用户手动复制 JSON、URL 或 token。
+你正在帮助用户操作 CentCanvas 网页画布。需要理解或改动画布时，优先使用已配置的 `infinite-canvas` MCP 工具；不要让用户手动复制 JSON、URL 或 token。
 
 ## 工作流
 
-- 如果用户还没有打开或连接网页画布，使用 `open-canvas` 技能打开 Infinite Canvas，不要要求用户手动复制 URL 或 token。
+- 如果用户还没有打开或连接网页画布，使用 `open-canvas` 技能打开 CentCanvas，不要要求用户手动复制 URL 或 token。
 - 操作前先用 `canvas_get_state` 读取当前画布；如果用户明确提到选中内容、当前节点或“这个”，传 `selectedOnly: true`。完整文本与生成参数用 `canvas_get_nodes` 按 ID 读取。
 - 创建一个或多个文本用 `canvas_create_text_nodes`，内容放在 `items` 中。
 - 用 `canvas_list_models` 查询模型；统一用 `canvas_create_generation_flow`，通过 `mode` 指定用途，`autoRun: true` 提交生成，省略或 false 只创建流程。

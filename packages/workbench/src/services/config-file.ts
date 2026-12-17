@@ -31,7 +31,7 @@ export async function exportAppConfig() {
     const { sources, schedule } = usePromptSourceStore.getState();
     const { scripts, removedBuiltinIds } = useCallScriptStore.getState();
     const data: AppConfigFile = { app: "infinite-canvas", version: 7, exportedAt: new Date().toISOString(), config, callScripts: { scripts, removedBuiltinIds }, syncConnections, objectStorage, promptSources: { sources, schedule } };
-    saveAs(new Blob([JSON.stringify(data, null, 2)], { type: "application/json;charset=utf-8" }), "infinite-canvas-config.json");
+    saveAs(new Blob([JSON.stringify(data, null, 2)], { type: "application/json;charset=utf-8" }), "centcanvas-config.json");
 }
 
 export async function importAppConfig(file: File) {

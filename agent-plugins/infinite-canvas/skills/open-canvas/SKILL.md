@@ -1,9 +1,9 @@
 ---
 name: open-canvas
-description: 启动 Infinite Canvas 本地服务并打开画布，让 MCP 工具连接当前网页。用户要求打开、启动、进入或使用 Infinite Canvas 画布时使用。
+description: 启动 CentCanvas 本地服务并打开画布，让 MCP 工具连接当前网页。用户要求打开、启动、进入或使用 CentCanvas 画布时使用。
 ---
 
-# Open Infinite Canvas
+# Open CentCanvas
 
 画布页面由本地服务提供，MCP 工具只能操作本地服务打开的网页；在线版网页不能被 MCP 操作。
 
@@ -15,7 +15,7 @@ description: 启动 Infinite Canvas 本地服务并打开画布，让 MCP 工具
 npx -y @basketikun/infinite-canvas@latest
 ```
 
-用户在 Infinite Canvas 项目源码中明确要求使用本地项目时，改为在仓库根目录运行 `pnpm dev`。
+用户在 CentCanvas 项目源码中明确要求使用本地项目时，改为在仓库根目录运行 `pnpm dev`。
 
 2. 从启动输出的「打开地址」取得服务地址（默认 `http://127.0.0.1:17371`），在当前 Agent 客户端的内置浏览器打开：
 

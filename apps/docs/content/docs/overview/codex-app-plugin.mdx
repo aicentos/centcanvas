@@ -1,11 +1,11 @@
 ---
 title: Codex App 插件
-description: 在 Codex App 中安装并使用 Infinite Canvas 插件
+description: 在 Codex App 中安装并使用 CentCanvas 插件
 ---
 
 # Codex App 插件
 
-Infinite Canvas 提供了一个 Codex App 插件，用来把 Codex 和本地版画布连接起来。安装后，你可以直接在 Codex 中说“打开 Infinite Canvas”，让 Codex 打开画布、读取节点、创建节点并触发生成流程。
+CentCanvas 提供了一个 Codex App 插件，用来把 Codex 和本地版画布连接起来。安装后，你可以直接在 Codex 中说“打开 CentCanvas”，让 Codex 打开画布、读取节点、创建节点并触发生成流程。
 
 插件源码位于仓库的 `agent-plugins/infinite-canvas/` 目录。
 
@@ -14,7 +14,7 @@ Infinite Canvas 提供了一个 Codex App 插件，用来把 Codex 和本地版�
 在终端运行：
 
 ```bash
-codex plugin marketplace add basketikun/infinite-canvas --sparse .agents/plugins --sparse agent-plugins/infinite-canvas
+codex plugin marketplace add aicentos/centcanvas --sparse .agents/plugins --sparse agent-plugins/infinite-canvas
 codex plugin add infinite-canvas@infinite-canvas-local
 ```
 
@@ -22,10 +22,10 @@ codex plugin add infinite-canvas@infinite-canvas-local
 
 ### 本仓库开发调试安装
 
-如果你正在 Infinite Canvas 仓库中开发插件，可以直接使用仓库自带的 marketplace：
+如果你正在 CentCanvas 仓库中开发插件，可以直接使用仓库自带的 marketplace：
 
 ```bash
-cd /path/to/infinite-canvas
+cd /path/to/centcanvas
 codex plugin marketplace add "$(pwd)"
 codex plugin add infinite-canvas@infinite-canvas-local
 ```
@@ -37,7 +37,7 @@ codex plugin add infinite-canvas@infinite-canvas-local
 新建 Codex 对话后，可以直接说：
 
 ```text
-打开 Infinite Canvas 新建画布 并连接好Codex
+打开 CentCanvas 新建画布 并连接好Codex
 ```
 
 插件会启动本地服务，然后在右侧打开服务提供的画布页面并自动新建画布，MCP 工具直接操作这个页面。只有明确要求使用本地项目时，插件才会在仓库中运行 `pnpm dev`。

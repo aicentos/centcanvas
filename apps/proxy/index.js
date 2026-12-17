@@ -147,5 +147,5 @@ const server = createProxyServer();
 server.listen(port, host, () => {
     const address = `http://${host}:${server.address().port}`;
     console.log(`${pkg.name} v${pkg.version} listening on ${address}`);
-    console.log(`Fill this address into Infinite Canvas → 配置 → 本地代理: ${address}`);
+    console.log(`Fill this address into CentCanvas → 配置 → 本地代理: ${address}`);
 });

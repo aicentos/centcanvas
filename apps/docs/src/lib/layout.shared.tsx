@@ -27,7 +27,7 @@ export const baseOptions: BaseLayoutProps = {
           <ArrowUpRight className="size-4" />
         </span>
       ),
-      url: 'https://canvas.best/',
+      url: 'https://canvas.centfox.aicentos.com/',
       external: true,
       on: 'nav',
     },

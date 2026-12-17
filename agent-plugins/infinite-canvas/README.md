@@ -1,13 +1,13 @@
-# Infinite Canvas Plugin
+# CentCanvas Plugin
 
-让 Codex / ZCode 可以打开并操作 Infinite Canvas。
+让 Codex / ZCode 可以打开并操作 CentCanvas。
 
 ## 安装
 
 ### Codex
 
 ```bash
-codex plugin marketplace add basketikun/infinite-canvas --sparse .agents/plugins --sparse agent-plugins/infinite-canvas
+codex plugin marketplace add aicentos/centcanvas --sparse .agents/plugins --sparse agent-plugins/infinite-canvas
 codex plugin add infinite-canvas@infinite-canvas-local
 ```
 
@@ -22,5 +22,5 @@ codex plugin add infinite-canvas@infinite-canvas-local
 安装后新建一个任务，然后输入：
 
 ```text
-帮我打开并连接到 Infinite Canvas
+帮我打开并连接到 CentCanvas
 ```

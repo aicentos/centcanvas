@@ -1,15 +1,15 @@
 {
   "name": "infinite-canvas",
   "version": "0.1.0",
-  "description": "Use ZCode to read and operate Infinite Canvas through the Infinite Canvas local MCP server.",
+  "description": "Use ZCode to read and operate CentCanvas through the CentCanvas local MCP server.",
   "author": {
-    "name": "basketikun",
-    "url": "https://canvas.best/"
+    "name": "Aicentos",
+    "url": "https://aicentos.com"
   },
-  "homepage": "https://canvas.best/",
-  "repository": "https://github.com/basketikun/infinite-canvas",
+  "homepage": "https://aicentos.com",
+  "repository": "https://github.com/aicentos/centcanvas",
   "license": "MIT",
-  "keywords": ["infinite-canvas", "canvas", "mcp", "agent"],
+  "keywords": ["centcanvas", "canvas", "mcp", "agent"],
   "skills": "skills",
   "mcpServers": {
     "infinite-canvas": {
